@@ -1,0 +1,2 @@
+Primer hem descarregat el repositori creat a la practica 2, despre´s hem creat un nou Branch per aquesta practica 3. Després hem canviat del branch local al nou. Després hem eliminat el contingut i hem afegit el contingut de l’arxiu 04_GuardemPartida penjat al Moodle de l’assignatura.
+Després hem modificat per permetre carregar partida des de la base de dades. Hem modificat els permisos de les carpetes i els arxius (arxius 700. carpetes 701). Hem creat la base de dades i hem modificat el php. Finalment, hem comprovat que es guardés la info a la base de dades.
